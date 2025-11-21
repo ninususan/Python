@@ -1,0 +1,14 @@
+# Python Mini Project
+
+This script demonstrates Python fundamentals including functions, loops, and data processing.
+
+### Task Performed:
+- Read user input
+- Stored information in lists
+- Processed data using conditions
+- Displayed formatted output
+
+### Example Code:
+students = ["John", "Arun", "Meena"]
+for i in students:
+    print("Student:", i)
